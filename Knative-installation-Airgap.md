@@ -1,1 +1,0 @@
-### Knative-installation-Airgap
